@@ -235,5 +235,17 @@ window.RECIPES = [
     time: "30 min",
     nutrition: { protein: 20, carbs: 85, fiber: 5, netCarbs: 80, goodFatPct: 71 },
     tags: ["Pasta", "Vegetarian", "Kids", "Italian"]
+  },
+  {
+    slug: "veg-fried-rice",
+    menu: "kids",
+    title: "10-Minute Veg Fried Rice",
+    kicker: "Quick & easy",
+    author: "Jagadish",
+    emoji: "🍚",
+    blurb: "Cold leftover rice, frozen veggies, garlic and soy sauce tossed on high heat. Ready in 10 minutes.",
+    time: "10 min",
+    nutrition: { protein: 10, carbs: 80, fiber: 5, netCarbs: 75, goodFatPct: 83 },
+    tags: ["Rice", "Vegetarian", "Kids", "Indo-Chinese", "Quick"]
   }
 ];
